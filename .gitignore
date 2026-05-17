@@ -1,0 +1,7 @@
+.env
+.venv/
+vemv/
+__pycache__/
+vector_db/
+*.pyc
+.DS_Store

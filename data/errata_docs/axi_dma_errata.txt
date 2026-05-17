@@ -1,0 +1,12 @@
+ERRATA-001:
+AXI DMA may stall during backpressure scenarios.
+
+Impact:
+Possible incomplete burst transaction.
+
+Recommended Verification:
+Run stress tests with delayed ready signal.
+
+Affected RTL:
+axi_dma_rd.v
+axi_dma_wr.v
